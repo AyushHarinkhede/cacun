@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
   <img src="./cacun.png" width="280" alt="Cacun Logo" />
   <br />
   <code><b>CACUN SYSTEM ECOSYSTEM | v2.5</b></code>
